@@ -1,0 +1,8 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/OnlyDive/OnlyDive-backend-spring.git
+	branch = master
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/OnlyDive/Angular-OnlyDive-Frontend.git
+	branch = master
